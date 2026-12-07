@@ -2,6 +2,7 @@
 name: Todo 앱
 summary: 날짜와 함께 할 일을 추가하고 완료·삭제·필터로 관리하는 웹 할 일 관리 앱
 status: done
+type: web
 stack: [HTML, CSS, JavaScript, localStorage]
 tool:
 portfolio: public
@@ -10,6 +11,7 @@ demo: https://gomtr72.github.io/20250713jisiksam/
 
 <!--
 status    : idea | in-progress | paused | done
+type      : web (웹앱) | desktop (PC 프로그램) | both (둘 다) | mobile (휴대폰 앱)
 tool      : Claude Code | Antigravity | 둘 다
 portfolio : public | summary | hidden
 2026-12-07 저장소의 README·코드·커밋 기록을 바탕으로 정리한 기록이다.
